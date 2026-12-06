@@ -71,7 +71,7 @@ Fixes below were applied by Claude on 2026-12-06 from the scan check in `prompt_
 | 759 | 131 | (row) | — | added | GPT-6 skipped it; copied from OCR text p.131 |
 
 ## Rules I decided on
-- "там же" →
-- Shared buildings →
-- Phone-only entries (no address) →
-- OCR errors (e.g. "И" for 11) →
+- "там же" → copy the earlier address into `address`; keep «там же» in `notes`
+- Shared buildings → one row per institution, same address repeated; jittered on the map so each stays clickable
+- Phone-only entries (no address) → keep the row, `address` = NA, listed in `missing_fields`; not mapped (13 rows)
+- OCR errors (e.g. "И" for 11) → fix only when the pattern is confirmed on a scan; everything else stays as printed
